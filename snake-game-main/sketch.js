@@ -35,3 +35,4 @@ function gameOver() {
   noLoop();
   text("Game Over!", 160, 200);
 }
+
